@@ -21,6 +21,9 @@ The code behind these is private. The [case studies](https://upchunk.github.io/#
 ## Merged open-source pull requests
 
 <!-- OSS:START -->
+- **[run-llama/llama_index](https://github.com/run-llama/llama_index)** — 9 merged PRs · latest: [#21065 feat(llms/openai): Add support for Mini and Nano variants of GPT 5.4](https://github.com/run-llama/llama_index/pull/21065)
+- **[run-llama/llama-agents](https://github.com/run-llama/llama-agents)** — 1 merged PR · latest: [#200 fix: :bug: Fix remove task functionality on _execute_task, specially when the task has gone missing](https://github.com/run-llama/llama-agents/pull/200)
+- **[pengxiaoo/llama-index-fastapi](https://github.com/pengxiaoo/llama-index-fastapi)** — 1 merged PR · latest: [#2 fix: Fix relative import and win error 10049](https://github.com/pengxiaoo/llama-index-fastapi/pull/2)
 <!-- OSS:END -->
 
 ## Public projects
