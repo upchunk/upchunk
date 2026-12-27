@@ -2,9 +2,9 @@
 
 **AI Engineer and Python Backend Engineer** in Surabaya, Indonesia (UTC+7), working remotely for a Taipei company since 2023.
 
-I build AI agents, RAG services and data pipelines, and make them cheaper, faster and more accurate. I'm the main engineer of the AI service behind TAM AI, a go-to-market platform by Growise.
+I build AI agents and the backends behind them. Most of my time goes into TAM AI, a platform by Growise that finds buyers for companies that export. I'm the main engineer of its AI service.
 
-**[Portfolio and case studies](https://upchunk.github.io/)** · **[CV (PDF)](https://upchunk.github.io/Habibul_Rahman_Qalbi_CV.pdf)** · **[LinkedIn](https://www.linkedin.com/in/upchunk/)** · **[Contact](https://upchunk.github.io/#contact)**
+**[Portfolio and case studies](https://upchunk.github.io/)**, **[CV (PDF)](https://upchunk.github.io/Habibul_Rahman_Qalbi_CV.pdf)**, **[LinkedIn](https://www.linkedin.com/in/upchunk/)**, **[Contact](https://upchunk.github.io/#contact)**
 
 ## Measured results
 
@@ -16,7 +16,7 @@ I build AI agents, RAG services and data pipelines, and make them cheaper, faste
 | Company search precision, TAM AI | 0.26 to 0.56 | 12 labelled searches; recall rose from 0.82 to 0.98 |
 | Spreadsheet search memory, AI Workflow | 655 MB to 82 MB | benchmark on 20,000 chunks |
 
-The code behind these is private. The [case studies](https://upchunk.github.io/#projects) explain how each result was reached, and what broke along the way.
+The code behind these is private. The [case studies](https://upchunk.github.io/#projects) explain how I got there, including two things that went wrong.
 
 ## Merged open-source pull requests
 
