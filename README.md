@@ -13,7 +13,7 @@ I build AI agents and the backends behind them. Most of my time goes into TAM AI
 | Cost per verified lead, TAM AI | over 50% lower | controlled evals on one lead-finding case |
 | Agent run time, TAM AI | 42% less, at 27% lower cost | 18 eval runs; correct runs rose from 16 to 18 |
 | Prompt size in long chats, TAM AI | 49% smaller | 21 of 21 eval checks passing before and after |
-| Company search precision, TAM AI | 0.26 to 0.56 | 12 labelled searches; recall rose from 0.82 to 0.98 |
+| Right companies found by search, TAM AI | 82% to 98% | recall on 12 labelled searches, with a third fewer results sent to the AI agent |
 | Spreadsheet search memory, AI Workflow | 655 MB to 82 MB | benchmark on 20,000 chunks |
 
 The code behind these is private. The [case studies](https://upchunk.github.io/#projects) explain how I got there, including two things that went wrong.
