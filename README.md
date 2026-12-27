@@ -10,13 +10,14 @@ I build AI agents and the backends behind them. Most of my time goes into TAM AI
 
 | What changed | Result | How it was measured |
 |---|---|---|
-| Cost per verified lead, TAM AI | over 50% lower | controlled evals on one lead-finding case |
 | Agent run time, TAM AI | 42% less, at 27% lower cost | 18 eval runs; correct runs rose from 16 to 18 |
 | Prompt size in long chats, TAM AI | 49% smaller | 21 of 21 eval checks passing before and after |
 | Right companies found by search, TAM AI | 82% to 98% | recall on 12 labelled searches, with a third fewer results sent to the AI agent |
+| Requests to change a market map understood correctly, TAM AI | 10 to 38 of 41 | labelled requests in five languages |
 | Spreadsheet search memory, AI Workflow | 655 MB to 82 MB | benchmark on 20,000 chunks |
+| Cost per verified lead, TAM AI | over 50% lower | one lead-finding case, three runs against one before the change |
 
-The code behind these is private. The [case studies](https://upchunk.github.io/#projects) explain how I got there, including two things that went wrong.
+The code behind these is private. The [case studies](https://upchunk.github.io/#projects) explain how I got there.
 
 ## Merged open-source pull requests
 
@@ -30,7 +31,7 @@ The code behind these is private. The [case studies](https://upchunk.github.io/#
 
 - [office-word-count](https://github.com/upchunk/office-word-count): drop-in replacement for a discontinued Python package, published on PyPI as [word-counter-upchunk](https://pypi.org/project/word-counter-upchunk/)
 - [3dvt-backend](https://github.com/upchunk/3dvt-backend) and [3dvt-frontend](https://github.com/upchunk/3dvt-frontend): Django and React research prototype that segments veins in ultrasound images and shows them in 3D
-- [HandWashMotionCNN](https://github.com/upchunk/HandWashMotionCNN): code for my [published paper](https://doi.org/10.12962/j23373539.v10i2.75377) on recognizing handwashing steps with a CNN
+- [HandWashMotionCNN](https://github.com/upchunk/HandWashMotionCNN): code for my [published paper](https://www.neliti.com/publications/501150/klasifikasi-gerakan-cuci-tangan-berbasis-convolutional-neural-network-cnn) on recognizing handwashing steps with a CNN
 - [web-selector-annotator](https://github.com/upchunk/web-selector-annotator): browser extension that finds and annotates unique page elements
 
 ## Tools I use most
@@ -38,7 +39,7 @@ The code behind these is private. The [case studies](https://upchunk.github.io/#
 - **AI:** LlamaIndex, Pydantic AI, OpenAI, Anthropic Claude, Google Gemini, embeddings, rerankers, LLM and agent evaluation
 - **Backend:** Python, FastAPI, Django, Celery, RabbitMQ, WebSockets
 - **Data:** MongoDB, PostgreSQL, Redis, Pinecone, Apache Airflow, Playwright
-- **Cloud:** Docker, AWS, GCP, Azure, GitHub Actions
+- **Cloud:** Docker, AWS, GCP, OCI, GitHub Actions
 
 ## Recent activity
 
