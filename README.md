@@ -45,11 +45,11 @@ Two fixes I would show first: [#19413](https://github.com/run-llama/llama_index/
 ## Recent activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#22939](https://github.com/run-llama/llama_index/pull/22939#issuecomment-5925097604) in [run-llama/llama_index](https://github.com/run-llama/llama_index)
-2. 💪 Opened PR [#22239](https://github.com/run-llama/llama_index/pull/22239) in [run-llama/llama_index](https://github.com/run-llama/llama_index)
-3. ℹ️ Labeled issue [#22238](https://github.com/run-llama/llama_index/issues/22238) in [run-llama/llama_index](https://github.com/run-llama/llama_index)
-4. ℹ️ Labeled issue [#22238](https://github.com/run-llama/llama_index/issues/22238) in [run-llama/llama_index](https://github.com/run-llama/llama_index)
-5. ❗ Opened issue [#22238](https://github.com/run-llama/llama_index/issues/22238) in [run-llama/llama_index](https://github.com/run-llama/llama_index)
+1. 🎉 Merged PR [#7](https://github.com/upchunk/upchunk.github.io/pull/7) in [upchunk/upchunk.github.io](https://github.com/upchunk/upchunk.github.io)
+2. 💪 Opened PR [#7](https://github.com/upchunk/upchunk.github.io/pull/7) in [upchunk/upchunk.github.io](https://github.com/upchunk/upchunk.github.io)
+3. 🎉 Merged PR [#6](https://github.com/upchunk/upchunk.github.io/pull/6) in [upchunk/upchunk.github.io](https://github.com/upchunk/upchunk.github.io)
+4. 💪 Opened PR [#6](https://github.com/upchunk/upchunk.github.io/pull/6) in [upchunk/upchunk.github.io](https://github.com/upchunk/upchunk.github.io)
+5. 🎉 Merged PR [#5](https://github.com/upchunk/upchunk.github.io/pull/5) in [upchunk/upchunk.github.io](https://github.com/upchunk/upchunk.github.io)
 <!--END_SECTION:activity-->
 
 <img src="https://raw.githubusercontent.com/upchunk/upchunk/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution graph" width="100%" />
