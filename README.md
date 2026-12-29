@@ -4,7 +4,7 @@
 
 I build AI agents and the backends behind them. Most of my time goes into TAM AI, a Growise platform that finds buyers for companies that export. I'm the main engineer of its AI service.
 
-**[Portfolio and case studies](https://upchunk.github.io/)**, **[CV (PDF)](https://upchunk.github.io/Habibul_Rahman_Qalbi_CV.pdf)**, **[LinkedIn](https://www.linkedin.com/in/upchunk/)**, **[Contact](https://upchunk.github.io/#contact)**
+**[Portfolio and case studies](https://habibulrahman.com/)**, **[CV (PDF)](https://habibulrahman.com/Habibul_Rahman_Qalbi_CV.pdf)**, **[LinkedIn](https://www.linkedin.com/in/upchunk/)**, **[Contact](https://habibulrahman.com/#contact)**
 
 ## Measured results
 
@@ -16,7 +16,7 @@ I build AI agents and the backends behind them. Most of my time goes into TAM AI
 | Requests to change a map of possible buyers understood correctly, TAM AI | 10 to 38 of 41 | labelled requests in five languages |
 | Spreadsheet search memory, AI Workflow | 655 MB to 82 MB | benchmark on 20,000 chunks |
 
-The code behind these is private. The [case studies](https://upchunk.github.io/#projects) explain how I got there.
+The code behind these is private. The [case studies](https://habibulrahman.com/#projects) explain how I got there.
 
 ## Merged open-source pull requests
 
