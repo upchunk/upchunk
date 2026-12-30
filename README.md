@@ -13,7 +13,7 @@ I build AI agents and the backends behind them. Most of my time goes into TAM AI
 | Agent run time, TAM AI | 42% less, at 27% lower cost | 18 eval runs; correct runs rose from 16 to 18 |
 | Prompt size in long chats, TAM AI | 49% smaller | 21 of 21 eval checks passing before and after |
 | Right companies found by search over stored data, TAM AI | 82% to 98% | recall on 12 labelled searches, with a third fewer results sent to the AI agent |
-| Requests to change a map of possible buyers understood correctly, TAM AI | 10 to 38 of 41 | labelled requests in five languages |
+| Requests to change a map of possible buyers understood correctly, TAM AI | 38 of 41 | labelled requests in English, Traditional and Simplified Chinese, Japanese and Korean |
 | Spreadsheet search memory, AI Workflow | 655 MB to 82 MB | benchmark on 20,000 chunks |
 
 The code behind these is private. The [case studies](https://habibulrahman.com/#projects) explain how I got there.
