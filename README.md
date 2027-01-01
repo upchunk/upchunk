@@ -4,6 +4,8 @@
 
 I build AI agents and the backends behind them. Most of my time goes into TAM AI, a Growise platform that finds buyers for companies that export. I'm the main engineer of its AI service.
 
+I'm open to full-time, contract and freelance work, and to joining a founder as a technical partner: email me about a role or project at [hello@habibulrahman.com](mailto:hello@habibulrahman.com).
+
 **[Portfolio and case studies](https://habibulrahman.com/)**, **[CV (PDF)](https://habibulrahman.com/Habibul_Rahman_Qalbi_CV.pdf)**, **[LinkedIn](https://www.linkedin.com/in/upchunk/)**, **[Contact](https://habibulrahman.com/#contact)**
 
 ## Measured results
@@ -41,15 +43,5 @@ Two fixes I would show first: [#19413](https://github.com/run-llama/llama_index/
 - **Backend:** Python, FastAPI, Django, Celery, RabbitMQ, WebSockets
 - **Data:** MongoDB, PostgreSQL, Redis, Pinecone, Apache Airflow, Playwright
 - **Cloud:** Docker, AWS, GCP, OCI, GitHub Actions
-
-## Recent activity
-
-<!--START_SECTION:activity-->
-1. 🎉 Merged PR [#16](https://github.com/upchunk/upchunk.github.io/pull/16) in [upchunk/upchunk.github.io](https://github.com/upchunk/upchunk.github.io)
-2. 💪 Opened PR [#16](https://github.com/upchunk/upchunk.github.io/pull/16) in [upchunk/upchunk.github.io](https://github.com/upchunk/upchunk.github.io)
-3. 🎉 Merged PR [#15](https://github.com/upchunk/upchunk.github.io/pull/15) in [upchunk/upchunk.github.io](https://github.com/upchunk/upchunk.github.io)
-4. 💪 Opened PR [#15](https://github.com/upchunk/upchunk.github.io/pull/15) in [upchunk/upchunk.github.io](https://github.com/upchunk/upchunk.github.io)
-5. 🎉 Merged PR [#14](https://github.com/upchunk/upchunk.github.io/pull/14) in [upchunk/upchunk.github.io](https://github.com/upchunk/upchunk.github.io)
-<!--END_SECTION:activity-->
 
 <img src="https://raw.githubusercontent.com/upchunk/upchunk/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution graph" width="100%" />
